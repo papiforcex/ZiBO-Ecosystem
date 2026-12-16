@@ -16,10 +16,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Unified `/interchat` & `&interchat` Management Suite:** Added `create`, `join`, `info`, `rotate-code`, and `kick` subcommands alongside full cross-platform parity for `setup`, `unlink`, `profile`, `ranking`, `report`, and `panel`.
 - **Smart Cross-Platform Display Names & Bidirectional Emoji Translation:** Relayed messages automatically format sender attribution across platforms (including linked Discord ↔ Fluxer identities) and translate ZiBO custom emojis in both directions.
 - **Cross-Platform Consent Notices & Pairing Code Privacy:** Newly connected channels automatically receive a clear transparency notice detailing real-time off-platform relaying and transient in-memory processing, while private pairing codes are delivered privately (ephemerally on Discord and via direct message on Fluxer).
+- **Fluxer Bot List (`fbl.gg`) Integration:** Added automated Fluxer server count reporting, startup command catalog synchronization, verified vote webhook rewards (`ZC` + consecutive vote streaks credited to canonical linked profiles), and dual-platform voting links in `/vote` & `&vote`.
+- **Direct Fluxer Bot Invites on ZiBO Accelerate:** Added localized (`FR`, `EN`, `ES`) **Add to Fluxer** invite actions alongside **Add to Discord** across `zibobot.com`.
 
 ### Changed
+- **Plain-Text Fluxer Webhook Parity & Canonical Channel Naming:** Upgraded Fluxer Inter-Chat delivery to match Discord's clean plain-text webhook layout (with compact embeds reserved strictly as a fallback) and standardized bot-managed channel names across both platforms to `「{emoji}」{channel-name}` (e.g., `「🌍」inter-chat` and `「🔒」{network-name}`).
 - **Canonical Cross-Platform Identity & Security:** Inter-Chat moderation bans, content filtering (anti-phishing, invite blocking, spam cooldowns), and activity statistics now resolve against unified canonical accounts across Discord and Fluxer.
-- **Resilient Fluxer Delivery:** Relayed messages to Fluxer channels automatically use native webhooks when available and fall back smoothly to compact styled embeds when webhook permissions are unavailable.
+- **Embed Field Consistency:** Standardized embed field titles across Discord and Fluxer commands to ZiBO's unified icon-and-underline style.
+- **Legal Documentation Update (`zibobot.com`):** Updated Legal Notice, Terms of Service, Privacy Policy, and Subscriptions terms to reflect registered publisher status, **Fluxer** platform coverage, `ZC` virtual currency, Inter-Chat V3 tier quotas, and transient in-memory cross-platform relay disclosures.
 
 ---
 
