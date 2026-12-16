@@ -6,7 +6,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
-# ZiBO V2 (`v2.0.0` → `v2.2.1` • Dec 2025 – Present)
+# ZiBO V2 (`v2.0.0` → `v2.3.0` • Dec 2025 – Present)
+
+## [2.3.0] - 2026-12-16
+
+### Added
+- **Inter-Chat V3 — Cross-Platform Global Network:** Expanded the Global Inter-Chat relay natively across **Discord** and **Fluxer**, enabling seamless real-time messaging and attachment sharing between communities on both platforms.
+- **Private Inter-Chat Networks & Discord ↔ Fluxer Bridges:** Introduced private, invite-code-secured networks (`IC-XXXXXX`) allowing communities to pair specific Discord and Fluxer channels into dedicated bridges or multi-server hubs with tiered slot quotas (`Free`: 1 network / 2 channels, `Lite`: 3 networks / 5 channels, `Premium`: 10 networks / 15 channels).
+- **Unified `/interchat` & `&interchat` Management Suite:** Added `create`, `join`, `info`, `rotate-code`, and `kick` subcommands alongside full cross-platform parity for `setup`, `unlink`, `profile`, `ranking`, `report`, and `panel`.
+- **Smart Cross-Platform Display Names & Bidirectional Emoji Translation:** Relayed messages automatically format sender attribution across platforms (including linked Discord ↔ Fluxer identities) and translate ZiBO custom emojis in both directions.
+- **Cross-Platform Consent Notices & Pairing Code Privacy:** Newly connected channels automatically receive a clear transparency notice detailing real-time off-platform relaying and transient in-memory processing, while private pairing codes are delivered privately (ephemerally on Discord and via direct message on Fluxer).
+
+### Changed
+- **Canonical Cross-Platform Identity & Security:** Inter-Chat moderation bans, content filtering (anti-phishing, invite blocking, spam cooldowns), and activity statistics now resolve against unified canonical accounts across Discord and Fluxer.
+- **Resilient Fluxer Delivery:** Relayed messages to Fluxer channels automatically use native webhooks when available and fall back smoothly to compact styled embeds when webhook permissions are unavailable.
+
+---
 
 ## [2.2.1] - 2026-12-15
 
