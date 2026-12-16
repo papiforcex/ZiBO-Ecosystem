@@ -6,7 +6,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
-# ZiBO V2 (`v2.0.0` → `v2.3.0` • Dec 2025 – Present)
+# ZiBO V2 (`v2.0.0` → `v2.4.0` • Dec 2025 – Present)
+
+## [2.4.0] - 2026-12-16
+
+### Added
+
+- **Multi-Platform Status Telemetry (`zibobot.com/status`):** Added dedicated **ZiBO Fluxer Bot (Fluxer Gateway)** health monitoring and 60-day rolling uptime history alongside Discord Gateway telemetry, plus live Discord vs. Fluxer channel breakdowns and private network counts for **Inter-Chat V3**.
+- **Multi-Platform `/stats` & `&stats` Breakdown:** Upgraded technical and Inter-Chat statistics commands across Discord and Fluxer to display combined and per-platform server, user, latency, connected channel, private network, and message counts.
+- **Private Inter-Chat V3 Network Management API:** Shipped authenticated REST endpoints for listing owned and joined private networks (with owner-only pairing codes and active tier quotas), rotating pairing codes (`IC-XXXXXX`), unlinking channels, and disbanding private networks with live cache synchronization.
+- **Public `/changelog` Page (`zibobot.com/changelog`):** Launched a live release history page synced directly with the ecosystem changelog, featuring structured version badges, categorized release notes, and a collapsible Generation 1 archive.
+
+### Changed
+
+- **Multi-Platform Global Telemetry:** Extended ecosystem statistics payloads with dedicated Discord and Fluxer server, user, Inter-Chat channel, linked account, and private network counters.
+- **ZiBO Accelerate Visual Polish (`zibobot.com`):** Introduced unified top-accent macOS window frames with Discord dark surfaces across feature previews, a 2-row Hero CTA grid with Discord & Fluxer platform icons, a streamlined viewport-centered header with a grouped **Resources** menu, scrollable command cards on `/commands`, and an active creator link in the footer.
+
+---
 
 ## [2.3.0] - 2026-12-16
 
