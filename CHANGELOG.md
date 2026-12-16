@@ -23,8 +23,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [2.2.0] - 2026-12-15
 
 ### Added
-- **Fluxer Platform Integration:** Integrated `@fluxerjs/core` into the ZiBO bot engine, bringing ZiBO natively to the Fluxer platform alongside Discord.
-- **Unified `CommandContext` Architecture:** Refactored core commands (economy, general, Inter-Chat, Minecraft, and admin) onto a unified cross-platform `CommandContext` abstraction with a dedicated Fluxer payload sanitizer.
+- **Fluxer Platform Integration:** Integrated Fluxer core support into the ZiBO bot engine, bringing ZiBO natively to the Fluxer platform alongside Discord.
+- **Unified CommandContext Architecture:** Refactored core commands (economy, general, Inter-Chat, Minecraft, and admin) onto a unified cross-platform command context abstraction with a dedicated Fluxer payload sanitizer.
 - **Discord ↔ Fluxer Account Linking (`&link`):** Implemented cross-platform account synchronization secured by a Dual-Auth verification flow, complete with a dedicated sync banner and a **Profile** tab in ZiBO Accelerate.
 
 ### Fixed
@@ -56,7 +56,7 @@ Complete ground-up modernization of the ZiBO ecosystem (initiated **December 31,
 
 ### Added
 - **ZiBO Bot V2 (TypeScript & Discord.js v14):**
-  - Rebuilt with strict TypeScript typing and a dependency-injected `ServiceContainer` architecture.
+  - Rebuilt with strict TypeScript typing and a dependency-injected service container architecture.
   - **Full Localization (`FR`, `EN`, `ES`):** Localized all commands, services, events, and utilities.
   - **ZiBO BanK & Economy V2:** Atomic balance operations, immutable transaction ledger, HD customizable virtual E-Cards (`/card`), peer-to-peer transfers, daily rewards, daily quests, inventory, and custom server shops with automated tax/revenue sharing.
   - **Inter-Chat Network V2:** Real-time webhook-powered cross-server chat with anti-phishing and content filtering, custom Inter-Chat display names and avatars, global moderation bans with autocomplete, maintenance toggles, and scheduled daily Inter-Chat quizzes.
@@ -64,7 +64,7 @@ Complete ground-up modernization of the ZiBO ecosystem (initiated **December 31,
   - **Top.gg Voting System:** Automated vote webhook rewards with consecutive vote streak bonuses and deduplicated notifications.
   - **ZiBO Craft Integration:** Slash commands for Minecraft server status, player profiles, and account linking.
   - **User-Installable Commands:** Expanded command accessibility to Discord user-installable contexts.
-- **ZiBO Connect API V2:** Strict n-tier Domain-Driven Design gateway (`Routes -> Middlewares -> Controllers -> Services -> Data Layer`), unified database topology eliminating V1 split-brain inconsistencies, stateless JWT authentication, dual Discord OAuth2 strategies, and real-time Socket.io gameplay rooms.
+- **ZiBO Connect API V2:** Strict n-tier Domain-Driven Design gateway (Routes, Middlewares, Controllers, Services, and Data Layer), unified database topology eliminating V1 split-brain inconsistencies, stateless JWT authentication, dual Discord OAuth2 strategies, and real-time Socket.io gameplay rooms.
 - **ZiBO Accelerate (`zibobot.com`):** New Vue 3 + Vite + Pinia web portal featuring the public showcase, command explorer, and live server/economy administration dashboard.
 - **Terminal Breaker (`breaker.papiforcex.com`):** Launched the cyberpunk multiplayer arcade game for both web browsers and Discord Voice Activities.
 
@@ -72,30 +72,30 @@ Complete ground-up modernization of the ZiBO ecosystem (initiated **December 31,
 
 # Generation 1 Archive (`v0.1` → `v9.1` • 2019 – 2025)
 
-> Historical record reconstructed from legacy project archives and Generation 1 Git history (`Oct 2022 – Sep 2025`). Generation 1 used legacy sequential version numbering (`v0.1`–`v9.1`) prior to the V2 SemVer reset.
+> Historical record covering the first generation of ZiBO prior to the V2 Semantic Versioning reset.
 
 ## [v9.1] - 2024-02 to 2025-09 (Final Generation 1 Era)
 - **Minecraft Integration & Music Retirement (May 2025):** Added initial ZiBO Craft Minecraft commands and banner assets; permanently retired the legacy music feature from the main bot.
-- **ZiBO AI & OpenAI Integration (Dec 2024 – May 2025):** Added GPT integration to user-installable commands, guild-based ZiBO AI assistant with discussion locking, and API-backed AI routing.
-- **Guild Store & Inventory System (Mar 2025):** Introduced custom server shops, custom shop banners, role assignment rewards, and the `/inventory` command; began extracting economy logic into dedicated helpers.
-- **Inter-Chat Connect & Moderation Hardening (Jun – Nov 2024):** Added interactive Inter-Chat Connect panels with channel option dropdowns, support for existing channels, anti-invite/profanity/file filtering, private deletion commands, and a dedicated channel listener (`listeners/channels.js`).
-- **Modular Listener Split (Feb 2024):** Separated bot event handling into dedicated worker listeners (`guilds.js`, `interactions.js`, `messages.js`, `ready.js`) and controllers (`commands.js`, `filters.js`, `mailer.js`, `server.js`) on `discord.js v14.18` + `MongoDB` + `Express`.
+- **ZiBO AI & OpenAI Integration (Dec 2024 – May 2025):** Added GPT integration to user-installable commands, a guild-based ZiBO AI assistant with discussion locking, and API-backed AI routing.
+- **Guild Store & Inventory System (Mar 2025):** Introduced custom server shops, custom shop banners, automated role assignment rewards, and the `/inventory` command, alongside a dedicated economy service layer.
+- **Inter-Chat Connect & Moderation Hardening (Jun – Nov 2024):** Added interactive Inter-Chat Connect panels with channel option dropdowns, support for existing channels, anti-invite/profanity/file filtering, private message deletion commands, and automated channel monitoring.
+- **Modular Event & Controller Split (Feb 2024):** Separated bot event handling into dedicated listeners (guilds, interactions, messages, channels, ready) and modular controllers (commands, content filters, email alerts, internal web server) on Discord.js v14, MongoDB, and Express.
 
 ## [v9.1 — ZOTB Companion] - 2022 to 2025
-- **`ZOTB_9.1` (ZiBO On The Beat):** Dedicated standalone music bot (`discord.js v14`, `@discordjs/voice`, `@distube/ytdl-core`, `yt-search`, `ffmpeg`) spun off to isolate voice playback from the core community bot.
+- **ZOTB (ZiBO On The Beat):** Dedicated standalone music companion bot built on Discord.js v14 and Discord Voice, spun off to isolate audio streaming and playback from the core community bot.
 
 ## [v8.3A / v8.3B] - 2022-05 to 2022-11
-- **Discord.js v14 & MongoDB Migration (`ZiBO_8.3A`):** Upgraded to `discord.js v14.0`, introduced `mongodb` persistence, `discord-modals`, and began migrating legacy prefix commands to native Discord Slash Commands (`/say`, `/help`, `/profile`, `/invite`, `/support`, `/feedback`) alongside the initial Git repository setup (`Oct 2022`).
-- **Multi-Shard Exploration (`ZiBO_8.3B`):** Tested multi-shard architecture (`index_shard1.js`, `index_shard2.js`, `operator.js`) while running the modular bot suite (`iArcadia`, `iCommunity`, `iMusic`, `iSmart`).
+- **Discord.js v14 & MongoDB Migration (`v8.3A`):** Upgraded to Discord.js v14, introduced MongoDB persistence and modal dialogs, and began migrating legacy prefix commands to native Discord Slash Commands (`/say`, `/help`, `/profile`, `/invite`, `/support`, `/feedback`) alongside initial version-controlled development.
+- **Multi-Shard Exploration (`v8.3B`):** Prototyped a multi-shard runtime architecture with an operator process while running the four-module bot suite (Arcadia, Community, Music, and Smart Bot).
 
 ## [v6.4 – v7.1] - 2022-01 to 2022-07
-- **Voice & Interaction Upgrade:** Upgraded to `discord.js v13.6` with `@discordjs/voice` and a custom interaction handler (`PFXInteract.cjs`), continuing the split-module architecture (`iArcadia`, `iCommunity`, `iMusic`, `iSmart`) backed by MySQL and Canvas image generation.
+- **Voice & Interaction Upgrade:** Upgraded to Discord.js v13.6 with dedicated voice pipeline support and a custom interaction routing framework, continuing the split-module architecture backed by MySQL and Canvas image generation.
 
 ## [v5.1] - 2021-08 to 2021-12
-- **Discord.js v13 & Multi-Module Architecture (`ZiBO_5.1_DJS12`):** Transitioned toward `discord.js v13.4` and split bot responsibilities into four thematic modules: `iArcadia` (games/fun), `iCommunity` (community/moderation), `iMusic` (ZiBO On The Beat), and `iSmart` (ZiBO Smart Bot).
+- **Discord.js v13 & Multi-Module Architecture (`v5.1`):** Transitioned to Discord.js v13 and split bot responsibilities into four thematic modules: **Arcadia** (games & entertainment), **Community** (server management & moderation), **Music** (ZiBO On The Beat), and **Smart Bot** (automated utilities).
 
 ## [v3.0] - 2021-04 to 2021-07
-- **Feature Expansion:** Expanded `discord.js v12` bot with Canvas image generation, Top.gg SDK integration, anti-spam protection, reaction roles, poll embeds, YouTube audio streaming (`ytdl-core`, `ffmpeg`), anime/GIF APIs, and local/SQLite/MySQL storage (`lowdb`, `better-sqlite3`, `mysql`).
+- **Feature Expansion (`v3.0`):** Expanded the Discord.js v12 bot with Canvas image generation, Top.gg SDK integration, anti-spam protection, reaction roles, poll embeds, YouTube audio streaming, anime & GIF integrations, and SQLite/MySQL persistence.
 
 ## [v0.1 – v2.1] - 2019 to 2021-04 (Genesis)
-- **Early Prototypes (`ZiBO_0.1`, `ZiBO_0.3`, `ZiBO_2.1`):** Initiated in 2019 as a personal French community Discord bot built in JavaScript on `discord.js v12`, introducing the first command & event loaders (`clear`, `help`, `infos`, `ping`, `server`, `ready`, `message`).
+- **Early Prototypes (`v0.1`, `v0.3`, `v2.1`):** Initiated in 2019 as a personal French community Discord bot built in JavaScript on Discord.js v12, introducing the first modular command and event loaders (`clear`, `help`, `infos`, `ping`, `server`).
