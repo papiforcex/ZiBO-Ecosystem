@@ -107,30 +107,58 @@ Complete ground-up modernization of the ZiBO ecosystem (initiated **December 31,
 
 # Generation 1 Archive (`v0.1` → `v9.1` • 2019 – 2025)
 
-> Historical record covering the first generation of ZiBO prior to the V2 Semantic Versioning reset.
+> Historical record covering the first generation of ZiBO and its early ecosystem companions prior to the V2 Semantic Versioning reset.
 
-## [v9.1] - 2024-02 to 2025-09 (Final Generation 1 Era)
-- **Minecraft Integration & Music Retirement (May 2025):** Added initial ZiBO Craft Minecraft commands and banner assets; permanently retired the legacy music feature from the main bot.
-- **ZiBO AI & OpenAI Integration (Dec 2024 – May 2025):** Added GPT integration to user-installable commands, a guild-based ZiBO AI assistant with discussion locking, and API-backed AI routing.
-- **Guild Store & Inventory System (Mar 2025):** Introduced custom server shops, custom shop banners, automated role assignment rewards, and the `/inventory` command, alongside a dedicated economy service layer.
-- **Inter-Chat Connect & Moderation Hardening (Jun – Nov 2024):** Added interactive Inter-Chat Connect panels with channel option dropdowns, support for existing channels, anti-invite/profanity/file filtering, private message deletion commands, and automated channel monitoring.
-- **Modular Event & Controller Split (Feb 2024):** Separated bot event handling into dedicated listeners (guilds, interactions, messages, channels, ready) and modular controllers (commands, content filters, email alerts, internal web server) on Discord.js v14, MongoDB, and Express.
+## [v9.1] - 2023-05 to 2025-09 (Final Generation 1 Era)
 
-## [v9.1 — ZOTB Companion] - 2022 to 2025
-- **ZOTB (ZiBO On The Beat):** Dedicated standalone music companion bot built on Discord.js v14 and Discord Voice, spun off to isolate audio streaming and playback from the core community bot.
+- **ZiBO Craft Arrival & Music Retirement (May 2025):** Integrated **ZiBO Craft** Minecraft survival commands and in-game ZiBO BanK stats synchronization; permanently retired the legacy music playback feature from the main bot.
+- **ZiBO NGX & Early Accelerate Hub (Mar – Nov 2025):** Launched the **ZiBO NGX** desktop companion (Discord Rich Presence, Steam game detection, in-game overlay, shared Notes) and the first standalone **Accelerate** web hub uniting ZiBO Bot, ZiBO NGX, ZiBO Craft, and web AI chat.
+- **Guild E-Shop & Inventory System (Mar 2025):** Introduced customizable server shops with custom banners, automated Discord role assignments on purchase, and the `/inventory` command backed by a dedicated economy service layer.
+- **First Official Website, GitBook Docs & Discord App SKUs (Jun – Nov 2024):** Launched the first standalone showcase site (`zibo.papiforcex.com`), official community documentation (`docs.zibobot.com`), Discord App Store SKUs, customizable HD **ZiBO E-Card** skins, vote rewards, and interactive **Inter-Chat Connect** panels with channel dropdown selectors and anti-phishing / anti-invite moderation.
+- **Modular Architecture Split (Feb 2024):** Refactored the long-running single-file bot into dedicated event listeners, feature helpers, content filters, and an internal telemetry server.
+- **Inter-Chat V2, ZiBO Connect Web & Real AI (May – Oct 2023):** Shipped the major **Inter-Chat V2** overhaul (May 2023), launched **ZiBO Connect** web management for Notes, **ZiBO BanK**, and **E-Shop** (May – Aug 2023), introduced GPT-powered AI commands & the **"El Chato"** web chat assistant (May – Oct 2023), and began migrating prefix commands systematically to Discord Slash Commands.
 
-## [v8.3A / v8.3B] - 2022-05 to 2022-11
-- **Discord.js v14 & MongoDB Migration (`v8.3A`):** Upgraded to Discord.js v14, introduced MongoDB persistence and modal dialogs, and began migrating legacy prefix commands to native Discord Slash Commands (`/say`, `/help`, `/profile`, `/invite`, `/support`, `/feedback`) alongside initial version-controlled development.
-- **Multi-Shard Exploration (`v8.3B`):** Prototyped a multi-shard runtime architecture with an operator process while running the four-module bot suite (Arcadia, Community, Music, and Smart Bot).
+---
 
-## [v6.4 – v7.1] - 2022-01 to 2022-07
-- **Voice & Interaction Upgrade:** Upgraded to Discord.js v13.6 with dedicated voice pipeline support and a custom interaction routing framework, continuing the split-module architecture backed by MySQL and Canvas image generation.
+## [ZOTB] - 2022 to 2025 (ZiBO On The Beat Companion)
 
-## [v5.1] - 2021-08 to 2021-12
-- **Discord.js v13 & Multi-Module Architecture (`v5.1`):** Transitioned to Discord.js v13 and split bot responsibilities into four thematic modules: **Arcadia** (games & entertainment), **Community** (server management & moderation), **Music** (ZiBO On The Beat), and **Smart Bot** (automated utilities).
+- **Dedicated Music Companion:** Spun off **ZOTB (*ZiBO On The Beat*)** as an independent standalone voice and music bot on Discord.js v14, carrying on voice audio streaming and queue controls separately from the core community bot.
+
+---
+
+## [v8.3] - 2022-05 to 2022-11
+
+- **Discord.js v14 & Cloud Database Migration:** Upgraded the bot platform to Discord.js v14, transitioned persistence toward MongoDB cloud storage, introduced interactive modal dialogs and mini-games (`Chance`, `Tic-Tac-Toe`, `Heads or Tails`), and debuted Canvas-rendered user profile banners alongside the first native Slash Commands.
+- **Multi-Shard Exploration:** Explored dual-worker sharding and early E-Card / VIP foundations to prepare the community bot for larger server scale.
+
+---
+
+## [v6.4 – v7.1] - 2022-02 to 2022-07
+
+- **Post-Shutdown Rebuild & Proto-Localization:** Following the unexpected takedown of the original public bot in early 2022, rebuilt ZiBO from the ground up on Discord.js v13.6—extracting text, commands, events, and embeds into structured external language data files as ZiBO's earliest localization foundation.
+- **Playful Rule-Based Chatbot:** Introduced a custom pattern-matching conversational assistant featuring natural-language command matching and escalating witty replies when repeatedly pinged.
+
+---
+
+## [v5.1] - 2021-10 to 2021-12
+
+- **Four-Bot Fleet Split:** Transitioned to Discord.js v13 and split responsibilities across four specialized companions—**ZiBO XS** (core utility & social), **ZOTB** (*ZiBO On The Beat* music), **Arcadia** (games & entertainment), and **Community** (server tooling & automation).
+- **Birth of Inter-Chat & ZiBO BanK:** Shipped the very first version of **Inter-Chat** (real-time cross-server chat) alongside the debut of **ZiBO BanK** (message-driven economy with wallet cards, bank savings, and early custom card skins).
+
+---
 
 ## [v3.0] - 2021-04 to 2021-07
-- **Feature Expansion (`v3.0`):** Expanded the Discord.js v12 bot with Canvas image generation, Top.gg SDK integration, anti-spam protection, reaction roles, poll embeds, YouTube audio streaming, anime & GIF integrations, and SQLite/MySQL persistence.
 
-## [v0.1 – v2.1] - 2019 to 2021-04 (Genesis)
-- **Early Prototypes (`v0.1`, `v0.3`, `v2.1`):** Initiated in 2019 as a personal French community Discord bot built in JavaScript on Discord.js v12, introducing the first modular command and event loaders (`clear`, `help`, `infos`, `ping`, `server`).
+- **First Public Boom & Top.gg Launch:** Expanded rapidly with YouTube voice music streaming during Discord's golden music-bot era, live COVID-19 statistics trackers, dynamically generated Canvas images, reaction roles, polls, anti-spam protection, ZiBO's first database integration, and its first public Top.gg launch.
+
+---
+
+## [v2.1] - 2020-10 to 2021-02
+
+- **Revival (*PFX ZiBO 2.0*):** Relaunched in October 2020 after an initial pause with a full suite of classic server moderation, utility, anime, meme, and entertainment commands, plus early real-time info trackers and mini-game experiments.
+
+---
+
+## [v0.1 – v0.3] - 2019-12 to 2020-10 (Genesis)
+
+- **The First 60-Line Prototype:** Created in December 2019 as **PFX ZiBO**, a personal French community Discord bot starting from roughly 60 lines of JavaScript, introducing the very first core utility commands (`ping`, `help`, `infos`, `server`, `clear`) and early modular command/event loaders.
