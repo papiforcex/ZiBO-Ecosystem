@@ -6,7 +6,32 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
-# ZiBO V2 (`v2.0.0` → `v2.4.0` • Dec 2025 – Present)
+# ZiBO V2 (`v2.0.0` → `v2.5.0` • Dec 2025 – Present)
+
+## [2.5.0] - 2026-12-24
+
+### Added
+
+- **Featured Communities Directory (`zibobot.com/communities`):** Launched the public SFW community showcase uniting **Discord**, **Fluxer**, and **Discord × Fluxer Bridged** servers—complete with an interactive 3D-tilt Top 3 Spotlight podium, live search, platform/category/language filters, detailed server modals, and community reporting.
+- **Cross-Platform `/community`, `/bump` & `&bump` Engine:** Server administrators can opt in and manage their directory listing via `/community` (`&community`) or directly from the **Accelerate Dashboard**, while members can bump listed servers every 2 hours with `/bump` (`&bump`) to earn **1,500 ZC** (scaled by subscription tier).
+- **ZiBO Embedded Hub (Discord Activity):** Launching ZiBO as a Discord Activity outside an active Voice match now opens a sleek circular-orb **ZiBO Hub** featuring **Terminal Breaker**, **Accelerate Dashboard**, **ZiBO Portal**, and **Docs**, with native Discord external link handoff, Discord Rich Presence updates, smart Voice channel routing, late-joiner spectating, and an upgraded **ZiBO BanK & E-Card** wallet popup.
+- **Adaptive Reputation-Driven Inter-Chat Shield:** Upgraded Global Inter-Chat content moderation to a smart 2-tier pipeline—gently censoring everyday profanity for healthy users while automatically escalating repeat offenders and low-reputation accounts, keeping Private Bridges unencumbered and private.
+- **Per-Server Localized Inter-Chat Quizzes & Broadcasts:** Inter-Chat quizzes, maintenance notices, and server-join announcements now automatically adapt to each connected server's preferred language (`EN`, `FR`, `ES`), accepting multilingual answers.
+
+### Changed
+
+- **Terminal Breaker Theme System Overhaul:** Set **Stealth Obsidian** as the default theme, organized themes into clear categories (Dark & Light, Gradients, Classic Accents), added a new signature gradient theme, and bound button fills, background sunset horizons, and floating particles to update live with every theme switch.
+- **Accelerate Header & Legal Transparency (`zibobot.com`):** Streamlined navigation bar ergonomics for the new Communities directory and updated the Privacy Policy and Terms of Service for Featured Communities listing consent and moderation clarity.
+- **Full Internationalization (`EN` / `FR` / `ES`) & Platform-Ready Core:** Completed a full localization pass across bot commands, notices, and vote notifications, refreshed global bot presence messages, and modularized internal platform adapters to prepare for future chat platforms.
+- **Ecosystem-Wide Security & Reliability Hardening:** Strengthened economy balance operations, cooldown claims, guild administration checks, multiplayer match verification, API rate limiting, and zero-vulnerability dependency hygiene across the API and Bot.
+
+### Fixed
+
+- **Polar Cryo Light Theme Visibility:** Resolved high-contrast visibility and overlay issues in Terminal Breaker's Polar Cryo theme and removed redundant pulsing status dots across lobby and menu pills.
+- **Inter-Chat False Positives:** Eliminated overly aggressive strict-mode filtering on ordinary messages while improving resilience against obfuscated spam and phishing links.
+- **Wallet Modal Sync State:** Fixed an infinite sync indicator inside the Terminal Breaker Wallet modal when displaying E-Card details and linked platform badges.
+
+---
 
 ## [2.4.0] - 2026-12-16
 
