@@ -6,7 +6,26 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
-# ZiBO V2 (`v2.0.0` → `v2.5.0` • Dec 2025 – Present)
+# ZiBO V2 (`v2.0.0` → `v2.6.0` • Dec 2025 – Present)
+
+## [2.6.0] - 2026-12-25
+
+### Added
+
+- **Inter-Chat V3.1:** Cross-platform reply quoting (`Discord ↔ Fluxer`, with clickable jump links on Private Bridges), automatic Edit & Delete synchronization on Private Bridges, optional embed/webhook forwarding, Clean Mirror mode, and per-bridge settings toggles in the Accelerate Dashboard.
+- **Web Subscriptions via Polar:** Monthly & Annual **ZiBO Lite** and **ZiBO Premium** web checkout with self-service Customer Portal management and an updated Refund Policy.
+- **Accelerate Dashboard Banking:** Live Wallet ↔ Bank Deposit & Withdraw transfers directly from the dashboard alongside your real equipped ZiBO E-Card.
+
+### Changed
+
+- **Accelerate Redesign & Polish:** Modernized homepage hero with live Discord mobile preview over a ZiBO V2 code backdrop, equal-height feature cards, glass-blur styling, streamlined navigation header, and sanitized public `/status` telemetry.
+- **Privacy & Automatic Data Retention:** Expanded Privacy Policy with transparent retention windows (automatic session & platform cache expiration, zero OAuth tokens stored at rest, and 7-day anonymous Private Bridge sync IDs with zero raw message archival) plus official Fluxer CDN avatar rendering.
+
+### Fixed
+
+- Resolved Dashboard E-Card balance coordinate overlaps, chained reply quote nesting, cross-platform display name formatting, and Fluxer-only notification preference persistence.
+
+---
 
 ## [2.5.0] - 2026-12-24
 
@@ -52,6 +71,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [2.3.0] - 2026-12-16
 
 ### Added
+
 - **Inter-Chat V3 — Cross-Platform Global Network:** Expanded the Global Inter-Chat relay natively across **Discord** and **Fluxer**, enabling seamless real-time messaging and attachment sharing between communities on both platforms.
 - **Private Inter-Chat Networks & Discord ↔ Fluxer Bridges:** Introduced private, invite-code-secured networks (`IC-XXXXXX`) allowing communities to pair specific Discord and Fluxer channels into dedicated bridges or multi-server hubs with tiered slot quotas (`Free`: 1 network / 2 channels, `Lite`: 3 networks / 5 channels, `Premium`: 10 networks / 15 channels).
 - **Unified `/interchat` & `&interchat` Management Suite:** Added `create`, `join`, `info`, `rotate-code`, and `kick` subcommands alongside full cross-platform parity for `setup`, `unlink`, `profile`, `ranking`, `report`, and `panel`.
@@ -61,6 +81,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Direct Fluxer Bot Invites on ZiBO Accelerate:** Added localized (`FR`, `EN`, `ES`) **Add to Fluxer** invite actions alongside **Add to Discord** across `zibobot.com`.
 
 ### Changed
+
 - **Plain-Text Fluxer Webhook Parity & Canonical Channel Naming:** Upgraded Fluxer Inter-Chat delivery to match Discord's clean plain-text webhook layout (with compact embeds reserved strictly as a fallback) and standardized bot-managed channel names across both platforms to `「{emoji}」{channel-name}` (e.g., `「🌍」inter-chat` and `「🔒」{network-name}`).
 - **Canonical Cross-Platform Identity & Security:** Inter-Chat moderation bans, content filtering (anti-phishing, invite blocking, spam cooldowns), and activity statistics now resolve against unified canonical accounts across Discord and Fluxer.
 - **Embed Field Consistency:** Standardized embed field titles across Discord and Fluxer commands to ZiBO's unified icon-and-underline style.
@@ -71,10 +92,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [2.2.1] - 2026-12-15
 
 ### Added
+
 - **Native Fluxer Custom Emojis:** Added a dedicated Fluxer custom emoji registry and automated emoji translation inside the Fluxer reply sanitizer so embeds and commands render with full ZiBO visual identity on Fluxer.
 - **Dynamic Fluxer Bot Invite Generator:** Added dynamic invite link generation across the bot and API using required Fluxer permissions.
 
 ### Changed
+
 - **Rich `&profile` Parity:** Aligned the Fluxer `&profile` command output and visuals with the Discord `/profile` experience.
 - **Semantic Versioning Alignment:** Standardized ecosystem release versioning to SemVer `2.2.1` across both Discord and Fluxer live status rotations.
 
@@ -83,11 +106,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [2.2.0] - 2026-12-15
 
 ### Added
+
 - **Fluxer Platform Integration:** Integrated Fluxer core support into the ZiBO bot engine, bringing ZiBO natively to the Fluxer platform alongside Discord.
 - **Unified CommandContext Architecture:** Refactored core commands (economy, general, Inter-Chat, Minecraft, and admin) onto a unified cross-platform command context abstraction with a dedicated Fluxer payload sanitizer.
 - **Discord ↔ Fluxer Account Linking (`&link`):** Implemented cross-platform account synchronization secured by a Dual-Auth verification flow, complete with a dedicated sync banner and a **Profile** tab in ZiBO Accelerate.
 
 ### Fixed
+
 - **Local Feature Banners:** Migrated feature embed banners (Economy, Inter-Chat, ZiBO Craft, Account Sync) to local bundled assets to resolve external image hosting display issues.
 - **Fluxer URL Previews:** Improved URL formatting in Fluxer text messages to prevent unintended embed clutter.
 
@@ -96,6 +121,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [2.1.0] - 2026-12-14
 
 ### Added
+
 - **ZiBO Accelerate Multi-Language Support (i18n):** Full French (`FR`), English (`EN`), and Spanish (`ES`) localization across all pages of `zibobot.com`, along with editorial UI refinements, mobile optimization, and SEO indexing.
 - **Public `/status` Telemetry Hub:** Launched live service health monitoring and 60-day historical uptime tracking on `zibobot.com/status`.
 - **Vice City Visual Theme & Decrypt Module:** Introduced the Vice City visual theme across ZiBO Accelerate and Terminal Breaker, plus the interactive Decrypt module and upgraded VFX in Terminal Breaker.
@@ -103,9 +129,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Ecosystem Notification System:** Added unified user notification preferences and in-app notifications across Accelerate and Terminal Breaker.
 
 ### Changed
+
 - **Official Currency Rebrand (`ZC`):** Transitioned the ZiBO BanK virtual currency symbol from `€` to **`ZC` (ZiBO Coins)** across the ecosystem.
 
 ### Fixed
+
 - **Terminal Breaker Multiplayer Stability:** Resolved cross-platform session concurrency issues, multi-socket edge cases, PVP shield handling, and mobile Activity display bugs.
 
 ---
@@ -115,6 +143,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 Complete ground-up modernization of the ZiBO ecosystem (initiated **December 31, 2025**) from a legacy JavaScript monolith to a 100% TypeScript and Vue 3 distributed architecture.
 
 ### Added
+
 - **ZiBO Bot V2 (TypeScript & Discord.js v14):**
   - Rebuilt with strict TypeScript typing and a dependency-injected service container architecture.
   - **Full Localization (`FR`, `EN`, `ES`):** Localized all commands, services, events, and utilities.
