@@ -6,7 +6,24 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
-# ZiBO V2 (`v2.0.0` → `v2.6.0` • Dec 2025 – Present)
+# ZiBO V2 (`v2.0.0` → `v2.7.0` • Dec 2025 – Present)
+
+## [2.7.0] - 2026-12-26
+
+### Added
+
+- **Discord Components V2 (Wave 1):** Upgraded `/help`, `/commands`, `/stats`, and `/vote` on Discord with modern Containers, Sections, and instant client-side collapsible drawers (powered by `discord.js@14.29.0`), while keeping full Fluxer compatibility.
+- **Accelerate Live Activity & Cashflow Telemetry:** Added live Daily Missions progress, Terminal Breaker career metrics, quick Notification toggles, a 7-day ZiBO BanK Cashflow chart, and a scrollable Transactions & Inventory ledger directly in the dashboard.
+
+### Changed
+
+- **Accelerate Bento Dashboard Overhaul:** Rebuilt all 6 dashboard workspaces (`Overview`, `ZiBO BanK`, `Linked Accounts`, `Billing & Plan`, `Inter-Chat Networks`, and `Server Management`) into a unified full-width obsidian Bento layout with a foldable sticky icon rail, shared semantic design tokens, enriched subscription & refund transparency cards, and streamlined single-bar server switching.
+
+### Fixed
+
+- Differentiated Global Inter-Chat vs. Private Bridge badges on the Server Management Inter-Chat tab, resolved right-edge clipping of the 16-digit E-Card number, and prevented sidebar label truncation on expanded desktop layouts.
+
+---
 
 ## [2.6.0] - 2026-12-25
 
