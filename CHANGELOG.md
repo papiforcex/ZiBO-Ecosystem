@@ -6,7 +6,26 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
-# ZiBO V2 (`v2.0.0` → `v2.7.0` • Dec 2025 – Present)
+# ZiBO V2 (`v2.0.0` → `v2.8.0` • Dec 2025 – Present)
+
+## [2.8.0] - 2026-12-27
+
+### Added
+
+- **Curated Feeds & Alerts (`Accelerate`, Discord & Fluxer):** Automated server-side alerts for Free Games (GamerPower), paid PC Game Deals (CheapShark with automatic Steam descriptions, genres, studios, release dates, and wide banners), YouTube uploads (native playable video embeds), and Twitch-ready live alerts. Supports single-channel Discord/Fluxer delivery with optional role pings, Private Bridge fan-out (Lite/Premium), direct Steam/Epic desktop launcher buttons with browser fallbacks, and anonymous click counters surfaced on the homepage telemetry.
+- **GDPR Self-Service Data Export:** Download a complete `.json` archive and standalone dark-mode `.html` report directly from the Account & Privacy modal (via the sidebar profile card or Linked Accounts), with a 24-hour cooldown and optional copy delivered to your verified email.
+- **Scoped & Timed Inter-Chat Bans:** `/icban add` now defaults to Global Inter-Chat only (keeping Private Bridges isolated), adds optional ban durations (`duration_hours`), and introduces `/icban list` for viewing active bans and expirations.
+
+### Changed
+
+- **Redesigned Homepage Hero & Modular Sections:** Anchored a reactive curved SVG-masked hero showcase with a live typewriter code backdrop, tilted phone preview, balanced `100svh` mobile layout, and permanent frosted header depth; extracted homepage blocks into dedicated section modules.
+- **Dashboard Component & Layout Polish:** Unified dashboard modals and custom obsidian dropdown selects, consolidated design tokens into a single source of truth, restored full-width Inter-Chat bridge cards with full setting descriptions, and added quick module shortcuts on Notifications & Broadcasts.
+
+### Fixed
+
+- Resolved a production CSS minification quirk that dropped standard `backdrop-filter` / `filter` rules (restoring glassmorphism blur and ambient glows in Firefox), prevented free giveaways from duplicating inside Game Deals feeds, fixed non-Steam portrait cover images and 3-column field wrapping on deal embeds, shortened the French Billing sidebar label to prevent truncation, and formatted discount badges cleanly (`-50%+`).
+
+---
 
 ## [2.7.0] - 2026-12-26
 
