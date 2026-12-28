@@ -4,9 +4,9 @@
 
 [![Website & Dashboard](https://img.shields.io/badge/Website-zibobot.com-FF5F00?style=flat-square)](https://zibobot.com)
 [![Documentation](https://img.shields.io/badge/Docs-docs.zibobot.com-C100FF?style=flat-square)](https://docs.zibobot.com)
-[![Live Status](https://img.shields.io/badge/Status-Live%20Telemetry-57F287?style=flat-square)](https://zibobot.com/status)
+[![Status](https://img.shields.io/badge/Status-Live%20Telemetry-57F287?style=flat-square)](https://zibobot.com/status)
 [![Support Server](https://img.shields.io/badge/Discord-Support%20Server-5865F2?style=flat-square)](https://discord.gg/h96cVRSP5S)
-[![Platforms](https://img.shields.io/badge/Platforms-Discord%20%E2%86%94%20Fluxer%20%7C%20Web%20%7C%20Minecraft-1E1F29?style=flat-square)](https://zibobot.com)
+[![ZiBO on BotBoard](https://www.botboard.gg/api/badge/zibo?type=servers)](https://www.botboard.gg/bots/zibo?ref=badge)
 
 Welcome to **`ZiBO-Ecosystem`** — the official public **showcase, changelog, and community issue-reporting hub** for **ZiBO**.
 
