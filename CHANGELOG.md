@@ -6,7 +6,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
-# ZiBO V2 (`v2.0.0` → `v2.8.0` • Dec 2025 – Present)
+# ZiBO V2 (`v2.0.0` → `v2.8.2` • Dec 2025 – Present)
+
+## [2.8.2] - 2026-12-29
+
+### Fixed
+
+- **Featured Communities & Minecraft Commands:** Fixed Discord `/community setup` and `/community edit` modal validation errors, improved Fluxer `&community confirm` invite verification, fixed the `/minecraft link` account verification flow, and corrected third-person activity text on `/minecraft profile`.
+- **Fluxer Parity & Reliability:** Fixed the `&link` feature banner display, added automatic Components V2 fallback rendering on Fluxer, fixed Private Bridge edit synchronization for fallback messages, localized dates across economy and profile commands, added Spanish Fluxer command aliases, and improved gateway reconnection resilience.
+
+### Improved
+
+- **Complete Trilingual Localization (`EN` / `FR` / `ES`):** Finished full translation coverage across all commands, modals, interactive buttons, and localized number formatting—honoring personal and server `/lang` preferences everywhere.
+- **Economy, Shop & Inter-Chat Safeguards:** Hardened server shop role hierarchy and price bounds, strengthened economy transaction and cooldown integrity, aligned subscription tier precedence across Discord and web plans, and added stronger Inter-Chat anti-impersonation and report cooldown protections.
+- **Official Announcements & Visual Polish:** Upgraded Official Announcement confirmation previews with multi-part auto-splitting and standardized embed layouts across Discord and Fluxer.
+
+---
 
 ## [2.8.0] - 2026-12-27
 
