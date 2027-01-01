@@ -6,7 +6,47 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
-# ZiBO V2 (`v2.0.0` → `v2.8.2` • Dec 2025 – Present)
+# ZiBO V2 (`v2.0.0` → `v2.10.0` • Dec 2025 – Present)
+
+## [2.10.0] - 2027-01-01
+
+### Added
+
+- **Private Inter-Chat Reactions Sync (`Discord ↔ Fluxer`):** Opt-in reaction mirroring for Unicode and supported ZiBO custom emojis across linked Private Network channels and threads.
+- **Private Inter-Chat Threads, Forums & Media Channel Mirroring:** Opt-in mirroring for threads, forum posts, and media channels across linked Private Networks, including matching tags, replies, edits, deletes, reactions, and thread status updates (rename, archive, lock, and delete).
+- **Dashboard Sync Toggles:** Added **Sync Reactions** and **Sync Threads & Forums** switches to Private Network settings (`EN`, `FR`, `ES`).
+- **Compatible Channel Types Showcase:** Added a visual overview of supported channel types (`Text`, `Announcements`, `Threads`, `Forums`, and `Media`) with color-coded Public and Private badges, alongside updated comparison table entries for **Reactions sync** and **Threads & forums sync**.
+
+### Changed
+
+- **Optional Target Channel on `/interchat setup` & `/interchat join`:** You can now specify a target channel directly on Discord and Fluxer to link Forum or Media channels from any text channel.
+- **Cleaner Feature Pages:** Removed redundant demo hints and teaser banners from the Inter-Chat and ZiBO BanK feature pages.
+
+### Fixed
+
+- **Thread Edit, Delete & Reaction Reliability:** Fixed message edits, deletes, and reactions inside mirrored threads and forum posts so updates stay in sync reliably across platforms.
+
+---
+
+## [2.9.0] - 2026-12-31
+
+### Added
+
+- **Public vs. Private Inter-Chat Comparison & Admin FAQ:** Added a clear side-by-side comparison table and a collapsible Admin FAQ covering bot filtering, edit/delete sync, silent Private Networks, optional economy/reputation, and zero chat-log archival.
+- **In-Dashboard Minecraft Account Linking:** Added a dedicated Minecraft linking modal on **Linked Accounts & Sync** (synced with the **Overview** workspace) alongside improved **ZiBO Craft** economy syncing.
+- **External Platform Status Strip:** Added live status indicators for **Discord** and **Fluxer** on the Status page and renamed uptime badges to **Last restart** for clearer deployment visibility.
+
+### Changed
+
+- **Public Inter-Chat Clarification & Unified Setup/Leave Commands:** Renamed user-facing "Global Inter-Chat" labels to **Public Inter-Chat** across the web app, bot, and legal documentation; merged `/interchat create` into `/interchat setup` (`public` or `private`, with a backward-compatible `&interchat create` alias); and renamed `/interchat unlink` to **`/interchat leave`** (FR: `quitter`, ES: `salir`, with an owner reminder when leaving a Private Network).
+- **Scheduled Inter-Chat Quizzes Disabled by Default:** Scheduled Public Inter-Chat quizzes are now turned off by default until future per-server toggles are introduced.
+
+### Fixed
+
+- **Sharp HD `/card` E-Card Backgrounds:** Upgraded background image resolution to eliminate blurry rendered E-Card backgrounds.
+- **Fluxer & Database Reliability:** Improved Fluxer status handling and economy profile database reliability.
+
+---
 
 ## [2.8.2] - 2026-12-29
 
