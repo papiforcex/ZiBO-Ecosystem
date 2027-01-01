@@ -252,7 +252,11 @@ Complete ground-up modernization of the ZiBO ecosystem (initiated **December 31,
 
 # Generation 1 Archive (`v0.1` → `v9.1` • 2019 – 2025)
 
-> Historical record covering the first generation of ZiBO and its early ecosystem companions prior to the V2 Semantic Versioning reset.
+> **Why is this section marked "Legacy / Generation 1"?**
+>
+> Between **December 2019** and **October 2022**, ZiBO was developed and backed up strictly locally without Git or a formal Semantic Versioning system — which is why early builds (`v0.1`–`v8.3`) are reconstructed from preserved local archives rather than commit history. Structured Git version control on GitHub began in **October 2022** (matching [Chapter 04 of Our Story](https://zibobot.com/story)).
+>
+> Similarly, ZiBO's web presence originally lived under its creator's personal domain (`papiforcex.com/zibo`, registered in 2021) and then `zibo.papiforcex.com` before moving to the standalone `zibobot.com` domain in **July 2024**. Active Semantic Versioning (`v2.x.y`) began with the ground-up TypeScript V2 rewrite on **December 31, 2025**.
 
 ## [v9.1] - 2023-05 to 2025-09 (Final Generation 1 Era)
 
